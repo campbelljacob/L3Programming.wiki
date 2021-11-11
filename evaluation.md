@@ -1,19 +1,23 @@
 Describe 2 relevant implications 
 
-Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
+Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
+usability =  making sure the program runs smoothly for the user and as easy as possible
 
  
 
 explaining relevant implications 
 
  
-Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.  
+Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.
+usability = to make sure the user can easily user the program without having to spend ages figuring out what keys correspond to what command  
 
   
 
 Addressing 2 relevant implications 
 
-Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. 
+Functionality = I provided and wrote instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested every stage of the game to ensure all bugs were fixed by the time the game was completed. 
+
+usability = I made the movement as easy as possible for the user by making movement the arrow keys and having the left key move left and the right key move right I also wrote instructions to make sure the user understands the controls
 
  
 
