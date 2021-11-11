@@ -1,6 +1,4 @@
 Space Invaders 
-use arrow keys to move
-spacebar to shoot enemies which slowly move down screen 
 
 How do you win? 
 win by killing all enemies while dodging bullets and not getting killed yourself
