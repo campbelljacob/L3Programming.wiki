@@ -24,10 +24,9 @@ usability = I made the movement as easy as possible for the user by making movem
 discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome. 
 
  
+When building the program the initial planning helped set the timeline of what I needed to do in order to complete the game on time. When using the projects area of GitHub where I created the tickets for the smaller steps of the program it was very helpful for the efficiency that the game was made, it made it really easy to know what I was up to and what I needed to do next and this helped me pick up problems and solve them while they were smaller and easier to manage rather than leaving them to snowball into bigger problems that would be harder to fix further down the track.  
 
-When building the program the initial planning helped set the larger targets / needs of the program. When using the projects area of GitHub where I created the tickets for the smaller parts steps of the program it was very helpful for the efficiency that the game was made. I was constantly evaluating what are the next small steps that help me stay on track and productive as it stopped me trying to take on a big problem all at once but do smaller steps and this helped me pick up problems and solve them while they were easier to manage.  
-
-The version control was helpful as I did lose some of my code somehow but that part was in an older version so I was able to go back and get it and incorporate it back into the current file.   
+The version control was helpful even though I didn't lose any code this year, but I knew if I had lost something that part would be in an older version so I would be  able to go back and get it and incorporate it back into the current file if need be.   
 
  
 
